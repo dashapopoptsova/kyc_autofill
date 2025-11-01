@@ -1,0 +1,1009 @@
+{
+  "meta": {
+    "doc_type": "docx",
+    "tables": 3,
+    "fingerprint": "7827752075272979478"
+  },
+  "detected_fields": [
+    {
+      "raw_label": "Клиент / Client\nПредставитель / Representative\nБенефициар / Beneficiary",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 0,
+          "row": 0,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "ОБЩАЯ ИНФОРМАЦИЯ\nGENERAL INFORMATION",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 0,
+          "col": 2
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "1",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 1,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "2",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 2,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "3",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 3,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "4",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 4,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "5",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 5,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "6",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 6,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "7",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 7,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "8",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 8,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "9",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 9,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "10",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 10,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "11",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 11,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "12",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 12,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "13",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 13,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "14",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 14,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "15",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 15,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "16",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 16,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "17",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 17,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "18",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 18,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "19",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 19,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "20",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 20,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "21",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 21,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "22",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 22,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "23",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 23,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "24",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 24,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "25",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 25,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "26",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 26,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "27",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 27,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "ЛИЦЕНЗИИ\nLICENSES",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 28,
+          "col": 2
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "28",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 29,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "28.1",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 30,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "28.2",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 31,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "28.3",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 32,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "28.4",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 33,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "СТРУКТУРА И СОСТАВ ОРГАНОВ УПРАВЛЕНИЯ\nSTRUCTURE AND COMPOSITION OF MANAGEMENT BODY",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 34,
+          "col": 2
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "29",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 35,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "29.1",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 36,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "29.2",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 37,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "29.3",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 38,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "29.4",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 39,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "30",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 40,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "ИНФОРМАЦИЯ О БАНКОВСКИХ СЧЕТАХ\nBANK ACCOUNT INFORMATION",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 41,
+          "col": 2
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "31",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 42,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "32",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 43,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "33",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 44,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "34",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 45,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "35",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 46,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "36",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 1,
+          "row": 47,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "raw_label": "Клиент / Представитель\nClient / Representative\n\n\n\n\n\nДата / Date ________________",
+      "context": null,
+      "field_type": "text",
+      "target": {
+        "docx": {
+          "table": 2,
+          "row": 0,
+          "col": 1
+        },
+        "pdf": null
+      },
+      "render": {
+        "mode": "docx_cell",
+        "font_pt": null,
+        "align": null,
+        "wrap": null
+      },
+      "confidence": 0.8
+    }
+  ]
+}

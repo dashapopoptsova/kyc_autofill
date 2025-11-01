@@ -1,0 +1,195 @@
+{
+  "bindings": {
+    "company.legal_name": {
+      "docx": {
+        "table": 1,
+        "row": 1,
+        "col": 1
+      }
+    },
+    "company.short_name": {
+      "docx": {
+        "table": 1,
+        "row": 2,
+        "col": 1
+      }
+    },
+    "company.inn": {
+      "docx": {
+        "table": 1,
+        "row": 5,
+        "col": 1
+      }
+    },
+    "company.kpp": {
+      "docx": {
+        "table": 1,
+        "row": 7,
+        "col": 1
+      }
+    },
+    "company.okpo": {
+      "docx": {
+        "table": 1,
+        "row": 8,
+        "col": 1
+      }
+    },
+    "company.reg_date": {
+      "docx": {
+        "table": 1,
+        "row": 11,
+        "col": 1
+      }
+    },
+    "company.website": {
+      "docx": {
+        "table": 1,
+        "row": 18,
+        "col": 1
+      }
+    },
+    "company.contacts.phone_main": {
+      "docx": {
+        "table": 1,
+        "row": 16,
+        "col": 1
+      }
+    },
+    "company.contacts.email_main": {
+      "docx": {
+        "table": 1,
+        "row": 17,
+        "col": 1
+      }
+    },
+    "company.addresses.legal.address_line": {
+      "docx": {
+        "table": 1,
+        "row": 13,
+        "col": 1
+      }
+    },
+    "company.addresses.legal.postal_code": {
+      "docx": {
+        "table": 1,
+        "row": 13,
+        "col": 1
+      }
+    },
+    "company.addresses.legal.country": {
+      "docx": {
+        "table": 1,
+        "row": 13,
+        "col": 1
+      }
+    },
+    "company.addresses.legal.region": {
+      "docx": {
+        "table": 1,
+        "row": 13,
+        "col": 1
+      }
+    },
+    "company.addresses.legal.city": {
+      "docx": {
+        "table": 1,
+        "row": 13,
+        "col": 1
+      }
+    },
+    "company.addresses.actual.address_line": {
+      "docx": {
+        "table": 1,
+        "row": 14,
+        "col": 1
+      }
+    },
+    "company.addresses.actual.postal_code": {
+      "docx": {
+        "table": 1,
+        "row": 14,
+        "col": 1
+      }
+    },
+    "company.addresses.actual.country": {
+      "docx": {
+        "table": 1,
+        "row": 14,
+        "col": 1
+      }
+    },
+    "company.addresses.actual.region": {
+      "docx": {
+        "table": 1,
+        "row": 14,
+        "col": 1
+      }
+    },
+    "company.addresses.actual.city": {
+      "docx": {
+        "table": 1,
+        "row": 14,
+        "col": 1
+      }
+    },
+    "company.banking.bank_name": {
+      "docx": {
+        "table": 1,
+        "row": 32,
+        "col": 1
+      }
+    },
+    "company.banking.account": {
+      "docx": {
+        "table": 1,
+        "row": 31,
+        "col": 1
+      }
+    },
+    "company.banking.bic": {
+      "docx": {
+        "table": 1,
+        "row": 36,
+        "col": 1
+      }
+    },
+    "company.banking.swift": {
+      "docx": {
+        "table": 1,
+        "row": 36,
+        "col": 1
+      }
+    },
+    "company.banking.corr_account": {
+      "docx": {
+        "table": 1,
+        "row": 35,
+        "col": 1
+      }
+    }
+  },
+  "unmapped": [
+    "Название на иностранном языке (полное и сокращенное) Name in a foreign language (full and short)",
+    "Организационно-правовая форма Legal form",
+    "ИНН в стране регистрации TIN in country of registration",
+    "Коды иностранной структуры без образования юр. лица Codes of foreign entity without legal personality",
+    "Номер регистрации Registration number",
+    "Орган регистрации Registration authority",
+    "Фактический адрес Actual address",
+    "Почтовый адрес Mailing address",
+    "Вид деятельности Type of activity",
+    "Страна основной деятельности Country of main activities",
+    "Цель установления деловых отношений Purpose of the business relationship",
+    "Размер уставного капитала Amount of capital",
+    "Форма собственности Type of ownership",
+    "Бенефициары c долей >25% Beneficiaries with share >25%",
+    "Статус клиента в России Client status in Russia",
+    "Выгодоприобретатель Beneficiary",
+    "Статус FATCA FATCA status",
+    "Способ получения документов из депозитария (для клиентов депозитария) Method of obtaining documents from the depository",
+    "Адрес банка Bank address",
+    "Банк-корреспондент Correspondent bank",
+    "Счет банка-корреспондента Correspondent account"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "company": {
+    "legal_name": "ООО «Ромашка»",
+    "short_name": "ООО «Ромашка»",
+    "inn": "7701234567",
+    "kpp": "770101001",
+    "ogrn": "1027700123456",
+    "reg_date": "15.03.2002",
+    "okpo": "12345678",
+    "okved": "27.12",
+    "website": "https://romashka.example",
+    "contacts": { "phone_main": "+7 (495) 123-45-67", "email_main": "info@romashka.example" },
+    "addresses": {
+      "legal":  { "postal_code": "101000", "country": "Россия", "region": "г. Москва", "city": "Москва", "address_line": "ул. Пушкина, д.1, оф.101" },
+      "actual": { "postal_code": "101000", "country": "Россия", "region": "г. Москва", "city": "Москва", "address_line": "ул. Пушкина, д.1, оф.101" },
+      "postal": { "postal_code": "101000", "country": "Россия", "region": "г. Москва", "city": "Москва", "address_line": "а/я 55" }
+    },
+    "banking": { "bank_name": "АО «БАНК»", "bic": "044525225", "swift": "SABRRUMMXXX", "account": "40702810000000000001", "corr_account": "30101810400000000225" },
+    "eio": {
+      "full_name": "Иванов Иван Иванович",
+      "position": "Генеральный директор",
+      "power_basis": "Устав",
+      "passport": { "series": "4500", "number": "123456", "issuer": "ГУ МВД РФ по г. Москве", "issue_date": "20.07.2016", "issuer_code": "770-001" },
+      "inn": "770765432109"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "bindings": {},
+  "unmapped": [
+    {
+      "raw_label": "Клиент / Client\nПредставитель / Representative\nБенефициар / Beneficiary",
+      "context": null
+    },
+    {
+      "raw_label": "ОБЩАЯ ИНФОРМАЦИЯ\nGENERAL INFORMATION",
+      "context": null
+    },
+    {
+      "raw_label": "1",
+      "context": null
+    },
+    {
+      "raw_label": "2",
+      "context": null
+    },
+    {
+      "raw_label": "3",
+      "context": null
+    },
+    {
+      "raw_label": "4",
+      "context": null
+    },
+    {
+      "raw_label": "5",
+      "context": null
+    },
+    {
+      "raw_label": "6",
+      "context": null
+    },
+    {
+      "raw_label": "7",
+      "context": null
+    },
+    {
+      "raw_label": "8",
+      "context": null
+    },
+    {
+      "raw_label": "8",
+      "context": null
+    },
+    {
+      "raw_label": "8",
+      "context": null
+    },
+    {
+      "raw_label": "8",
+      "context": null
+    },
+    {
+      "raw_label": "8",
+      "context": null
+    },
+    {
+      "raw_label": "9",
+      "context": null
+    },
+    {
+      "raw_label": "УДОСТОВЕРЕНИЕ ЛИЧНОСТИ\nID",
+      "context": null
+    },
+    {
+      "raw_label": "10",
+      "context": null
+    },
+    {
+      "raw_label": "11",
+      "context": null
+    },
+    {
+      "raw_label": "12",
+      "context": null
+    },
+    {
+      "raw_label": "13",
+      "context": null
+    },
+    {
+      "raw_label": "14",
+      "context": null
+    },
+    {
+      "raw_label": "15",
+      "context": null
+    },
+    {
+      "raw_label": "16",
+      "context": null
+    },
+    {
+      "raw_label": "17",
+      "context": null
+    },
+    {
+      "raw_label": "18",
+      "context": null
+    },
+    {
+      "raw_label": "КОНТАКТЫ\nCONTACTS",
+      "context": null
+    },
+    {
+      "raw_label": "19",
+      "context": null
+    },
+    {
+      "raw_label": "20",
+      "context": null
+    },
+    {
+      "raw_label": "21",
+      "context": null
+    },
+    {
+      "raw_label": "22",
+      "context": null
+    },
+    {
+      "raw_label": "23",
+      "context": null
+    },
+    {
+      "raw_label": "Клиент / Представитель\nClient / Representative",
+      "context": null
+    }
+  ]
+}

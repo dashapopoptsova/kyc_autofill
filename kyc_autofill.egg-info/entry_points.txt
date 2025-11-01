@@ -1,0 +1,2 @@
+[console_scripts]
+kyc = kyc_autofill.pipeline:main

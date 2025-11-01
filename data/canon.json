@@ -1,0 +1,25 @@
+{
+  "company": {
+    "legal_name": "",
+    "short_name": "",
+    "inn": "",
+    "kpp": "",
+    "ogrn": "",
+    "reg_date": "",
+    "okpo": "",
+    "okved": "",
+    "website": "",
+    "contacts": { "phone_main": "", "email_main": "" },
+    "addresses": {
+      "legal":  { "postal_code": "", "country": "", "region": "", "city": "", "address_line": "" },
+      "actual": { "postal_code": "", "country": "", "region": "", "city": "", "address_line": "" },
+      "postal": { "postal_code": "", "country": "", "region": "", "city": "", "address_line": "" }
+    },
+    "banking": { "bank_name": "", "bic": "", "swift": "", "account": "", "corr_account": "" },
+    "eio": {
+      "full_name": "", "position": "", "power_basis": "",
+      "passport": { "series": "", "number": "", "issuer": "", "issue_date": "", "issuer_code": "" },
+      "inn": ""
+    }
+  }
+}

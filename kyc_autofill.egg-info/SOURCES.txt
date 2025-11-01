@@ -1,0 +1,17 @@
+pyproject.toml
+kyc_autofill/analyzer.py
+kyc_autofill/filler.py
+kyc_autofill/llm_analyzer.py
+kyc_autofill/llm_client.py
+kyc_autofill/llm_or_analyzer.py
+kyc_autofill/llm_or_client.py
+kyc_autofill/mapper.py
+kyc_autofill/models.py
+kyc_autofill/pipeline.py
+kyc_autofill/utils.py
+kyc_autofill.egg-info/PKG-INFO
+kyc_autofill.egg-info/SOURCES.txt
+kyc_autofill.egg-info/dependency_links.txt
+kyc_autofill.egg-info/entry_points.txt
+kyc_autofill.egg-info/requires.txt
+kyc_autofill.egg-info/top_level.txt
